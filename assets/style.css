@@ -2328,3 +2328,13 @@ body{padding-top:26px}
   90% { opacity: 1; animation-timing-function: step-end; transform: scale(1); }
   94%, 100% { opacity: 0; transform: scale(.02, 1); }
 }
+
+/* Блок «Наши инструкторы» */
+.instr-list{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -1rem;padding:0 1rem 1rem;list-style:none}
+.instr-list::-webkit-scrollbar{display:none}
+.instr-item{scroll-snap-align:start;flex-shrink:0;width:70%}
+@media (min-width:640px){.instr-item{width:45%}}
+@media (min-width:768px){.instr-list{overflow:visible;flex-wrap:wrap;justify-content:center;gap:1.5rem;margin:0;padding:0 0 1rem}.instr-item{width:calc(25% - 1.125rem)}}
+.instr-card{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:1.5rem;background:#f3f4f6;box-shadow:0 10px 15px -3px rgb(0 0 0/.1),0 4px 6px -4px rgb(0 0 0/.1)}
+.instr-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;transition:transform .5s}
+.instr-card img:hover{transform:scale(1.05)}
