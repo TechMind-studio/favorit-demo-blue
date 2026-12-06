@@ -2338,3 +2338,14 @@ body{padding-top:26px}
 .instr-card{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:1.5rem;background:#f3f4f6;box-shadow:0 10px 15px -3px rgb(0 0 0/.1),0 4px 6px -4px rgb(0 0 0/.1)}
 .instr-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;transition:transform .5s}
 .instr-card img:hover{transform:scale(1.05)}
+
+/* Автодром: фото фоном со сменой кадров (как в site/components/Autodrom.tsx) */
+.ad-sec{isolation:isolate}
+.ad-bg{position:absolute;inset:0;z-index:-1}
+.ad-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ad-s{opacity:0;animation:adSlide 24s linear infinite both}
+.ad-ov{position:absolute;inset:0;background:linear-gradient(to right,rgb(38 67 138/.95),rgb(38 67 138/.82) 50%,rgb(38 67 138/.75))}
+.ad-d{display:none}
+@media (min-width:768px){.ad-m{display:none}.ad-d{display:block}}
+@keyframes adSlide{0%{opacity:0}3%{opacity:1}25%{opacity:1}28%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.ad-s{animation:none;opacity:0}}
